@@ -3,7 +3,7 @@
 
 ## Definitions of done ✅
 
-Ontwerpen & bouwen
+### Ontwerpen & bouwen
 
 * Je hebt een breakdownschets met uitleg hoe je in het component responsive design, progressive enhancement, performance en toegankelijkheid toepast
 
