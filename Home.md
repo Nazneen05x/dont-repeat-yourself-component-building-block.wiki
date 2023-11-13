@@ -7,10 +7,10 @@ Ontwerpen & bouwen
 
 * Je hebt een breakdownschets met uitleg hoe je in het component responsive design, progressive enhancement, performance en toegankelijkheid toepast
 
-*  je hebt een component gebouwd op basis van web standaarden, progressive enhancement, toegankelijkheid, responsive design en performance
+* Je hebt een component gebouwd op basis van web standaarden, progressive enhancement, toegankelijkheid, responsive design en performance
 
 ### Documenteren
 
-* je het het component getest op toegankelijkheid, progressive enhancement, performance en responsive design, en de bevindingen gedocumenteerd in de wiki
+* Je het het component getest op toegankelijkheid, progressive enhancement, performance en responsive design, en de bevindingen gedocumenteerd in de wiki
 
 * Je hebt een gebruikerstest gedaan, en de bevindingen gedocumenteerd in de wiki
