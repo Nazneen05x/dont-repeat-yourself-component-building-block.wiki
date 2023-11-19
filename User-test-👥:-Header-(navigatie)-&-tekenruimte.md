@@ -7,15 +7,34 @@
 
 ### Amber:
 
+* Homepagina duidelijk (wist dat het een navigatie is).
+* Moest alleen even zoeken waar tekenruimte staat.
+* Duidelijk, overzichtelijk en groot.
+
 ### Roelie:
+
+* Homepagina duidelijk (wist dat het een navigatie is).
+* Alleen verward omdat er twee navigatieknoppen zijn, dat heeft te maken met tekenen ( Begin gelijk met Tekenen! en tekenruimte).
+* Leuke navigatie.
 
 ### Maaike:
 
+* Fijne navigatie (wist dat het een navigatie is).
+
 ### Tante:
 
+* Homepagina duidelijk (wist dat het een navigatie is).
+
 ### Toef (broertje):
+* Homepagina duidelijk (wist dat het een navigatie is).
+
 
 ### Mom:
+
+* Niet duidelijk of het een navigatie was (dacht was een afbeelding).
+* Ze zag tekenruimte staan maar wist niet of er je op kon klikken (uiteindelijk wel gedaan).
+
+
 <img width="200" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/a6133794-dbbb-43ed-b146-05cb6f9ad86e">
 
 
