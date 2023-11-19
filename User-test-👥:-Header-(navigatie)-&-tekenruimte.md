@@ -1,14 +1,14 @@
 ## Doel user test 🎯
 
-## Homepagina (navigatie, header)
+## Homepagina (navigatie, header) 🖱️
 
 
 
 ### Feedback 🗣️
 
-## Tekenruimte pagina
+## Tekenruimte  pagina ✏️
 
 ### Feedback 🗣️
 
 
-## Conclusie 
+## Conclusie ⁉️
