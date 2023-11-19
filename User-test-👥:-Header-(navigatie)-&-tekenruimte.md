@@ -38,7 +38,7 @@
 
 ### Tante:
 
-<img width="350" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/2de9a741-ef23-4a2a-8a33-4fd64a5c99a8">
+<img width="300" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/2de9a741-ef23-4a2a-8a33-4fd64a5c99a8">
 
 
 ### Mom:
