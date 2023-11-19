@@ -20,6 +20,7 @@
 
 
 ### Feedback 🗣️
+### ideeën 💡
 
 ## Tekenruimte  pagina ✏️
 
@@ -48,6 +49,7 @@
 
 
 ### Feedback 🗣️
+### ideeën 💡
 
 
 ## Conclusie user test ⁉️
