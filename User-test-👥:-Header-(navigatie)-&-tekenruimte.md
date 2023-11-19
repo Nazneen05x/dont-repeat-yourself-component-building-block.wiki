@@ -14,7 +14,7 @@
 ### Tante:
 
 ### Mom:
-<img width="350" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/a6133794-dbbb-43ed-b146-05cb6f9ad86e">
+<img width="300" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/a6133794-dbbb-43ed-b146-05cb6f9ad86e">
 
 
 ### Toef (broertje):
@@ -38,12 +38,12 @@
 
 ### Tante:
 
-<img width="350" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/2de9a741-ef23-4a2a-8a33-4fd64a5c99a8">
+<img width="300" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/2de9a741-ef23-4a2a-8a33-4fd64a5c99a8">
 
 
 ### Mom:
 
-<img width="350" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/b296f76e-f9e2-4b3e-98f7-d34b69502160">
+<img width="300" alt="Scherm­afbeelding 2023-11-15 om 22 10 23" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/b296f76e-f9e2-4b3e-98f7-d34b69502160">
 
 
 ### Toef (broertje):
