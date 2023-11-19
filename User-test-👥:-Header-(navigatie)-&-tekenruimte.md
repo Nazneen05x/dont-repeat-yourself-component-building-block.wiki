@@ -52,6 +52,9 @@ Roelie:
 
 ## Tab toetsenbord ⌨️
 
+<img width="550" alt="Scherm­afbeelding 2023-11-19 om 21 57 29" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/a0b7ba70-fca2-420b-81d1-fe424c2782c6">
+
+
 ## Screenreader 🖥️
 
 ## Tekenruimte  pagina ✏️
