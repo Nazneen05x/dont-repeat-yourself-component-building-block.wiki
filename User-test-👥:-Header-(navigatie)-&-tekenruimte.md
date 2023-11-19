@@ -94,6 +94,27 @@ Zag het logo maar wist niet of je er op kon klikken, ging twijfelen, uiteindelij
 
 
 ### Feedback 🗣️
+Amber:
+
+* Onderscheid tussen teken canvas, alles is een witte vlak. Het header (navigatie) gedeelte andere kleur voor onderscheid.
+* Een bericht of knop (pijltjes) om terug naar de homepagina te gaan, is ook beter voor mensen met screenreaders.
+
+Roelie:
+
+* Ergens een knop plaatsen dat aangeeft om terug te gaan naar de homepagina.
+
+
+Maaike:
+
+* In de war of je kon tekenen door de muis, gaf niks aan je bent nu een potlood.
+
+* Kleine boodschap (bericht) om terug te gaan naar de homepagina.
+
+
+Toef (broertje):
+* Een knop (drie strepen icoon) linksboven om terug te gaan naar de homepagina.
+
+
 ### ideeën 💡
 
 
