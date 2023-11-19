@@ -57,6 +57,12 @@ Roelie:
 
 ## Screenreader 🖥️
 
+<img width="550" alt="Scherm­afbeelding 2023-11-19 om 22 00 42" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/bdaa9120-27e4-4f30-8373-7d4941af8540">
+
+<img width="550" alt="Scherm­afbeelding 2023-11-19 om 22 00 32" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/33408c4c-8263-4935-b8b0-01c11964b03b">
+
+
+
 ## Tekenruimte  pagina ✏️
 
 <img width="500" alt="Scherm­afbeelding 2023-11-19 om 02 33 41" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/c61ce63e-151c-4777-b84f-a9380b098020">
