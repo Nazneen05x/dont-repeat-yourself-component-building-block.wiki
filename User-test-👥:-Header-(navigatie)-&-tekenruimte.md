@@ -50,6 +50,9 @@ Roelie:
 * De navigatieknoppen een hover-element geven, en het element klikbaar maken.
 * De naam van navigatieknop Begin gelijk met Tekenen veranderen.
 
+## Tab toetsenbord ⌨️
+
+## Screenreader 🖥️
 
 ## Tekenruimte  pagina ✏️
 
