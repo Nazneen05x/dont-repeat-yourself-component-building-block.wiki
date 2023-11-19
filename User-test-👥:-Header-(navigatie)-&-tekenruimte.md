@@ -39,7 +39,15 @@
 
 
 ### Feedback 🗣️
+Maaike:
+* Het hele element klikbaar maken, wist niet dat je op de tekst moest klikken. 
+
+Roelie:
+* De twee navigatieknoppen veranderen (andere naam).
 ### ideeën 💡
+* De navigatieknoppen een hover-element geven, en het element klikbaar maken.
+* De naam van navigatieknop Begin gelijk met Tekenen veranderen.
+
 
 ## Tekenruimte  pagina ✏️
 
