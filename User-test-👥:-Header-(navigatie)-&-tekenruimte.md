@@ -131,3 +131,7 @@ Toef (broertje):
 
 - Er moet een navigatie op de pagina.
 - Muis veranderen naar een potlood.
+
+## Tab toetsenbord ⌨️
+
+## Screenreader 🖥️
