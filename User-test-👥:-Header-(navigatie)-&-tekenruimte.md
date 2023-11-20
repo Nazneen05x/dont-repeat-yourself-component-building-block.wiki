@@ -26,7 +26,9 @@ Verder heb ik een tab en screenreader test gedaan, om te kijken of de navigatie 
 
 Ik kom met mijn tab langs alle knoppen die een link hebben, dus dat is fijn. De screenreader komt ook langs alle knoppen en vertelt duidelijk op welke knop je bevindt. Enige nadeel is dat het eerst de hele url leest en dan pas vertelt welke knop je bevindt. Maar verder is alles duidelijk.
 
-Je kan er goed doorheen tabben, de screenreader leest goed de knoppen en de homepagina is duidelijk en overzichtelijk. Ik vind dat de homepagina geen extra standaard navigatie (menu) nodig heeft. Met hulp is het uiteindelijk mijn moeder ook gelukt om de navigatie (menu) te gebruiken. _Misschien een extra tekst  plaatsen met pijltjes dat je op de elementen kunt drukken, voor de eindgebruikers  die niet zo handig zijn met computers, soort van ondersteuning voor de navigatie (menu) en eindgebruikers._
+Je kan er goed doorheen tabben, de screenreader leest goed de knoppen en de homepagina is duidelijk en overzichtelijk. Ik vind dat de homepagina geen extra standaard navigatie (menu) nodig heeft. Met hulp is het uiteindelijk mijn moeder ook gelukt om de navigatie (menu) te gebruiken. 
+
+_Misschien een extra tekst  plaatsen met pijltjes dat je op de elementen kunt drukken, voor de eindgebruikers  die niet zo handig zijn met computers, soort van ondersteuning voor de navigatie (menu) en eindgebruikers._
 
 ### Tekenruimte pagina:
 
