@@ -162,6 +162,10 @@ Ik wilde testen of het bij een standaard navigatie (menu) het wel duidelijk voor
 
 Het was mijn moeder gelukt om deze vragen te beantwoorden en uit te voeren. Komt omdat het een normale standaard navigatie (menu) is en duidelijk documenten en homepagina  knoppen zag in het navigatie (menu). 
 
+
+<img width="500" alt="Scherm­afbeelding 2023-11-15 om 22 49 11" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-building-block/assets/112861261/409a623c-53d4-4338-b998-a4f93a7cde7b">
+
+
 ### Tab (toetsenbord en screenreader):
 
 Verder heb ik een tab en screenreader test gedaan, om te kijken of de navigatie (menu) van de homepagina toegankelijk is voor de mensen die niet kunnen zien en afhankelijk zijn van hun toetsenbord en screenreader. 
